@@ -1,0 +1,4 @@
+Nombre: Jose
+Apellido: hernandez
+Legajo: 789466
+Materia preferida: Algebra
